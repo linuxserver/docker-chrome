@@ -84,7 +84,7 @@ gnome-themes-extra-data         3.28-4                                deb
 gnupg                           2.4.7-21+deb13u1                      deb       
 gnupg-l10n                      2.4.7-21+deb13u1                      deb       
 gnupg-utils                     2.4.7-21+deb13u1+b5                   deb       
-google-chrome-stable            159.0.8154.107-1                      deb       
+google-chrome-stable            159.0.8154.112-1                      deb       
 gpg                             2.4.7-21+deb13u1+b5                   deb       
 gpg-agent                       2.4.7-21+deb13u1+b5                   deb       
 gpg-wks-client                  2.4.7-21+deb13u1+b5                   deb       
